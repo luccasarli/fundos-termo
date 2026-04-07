@@ -1,0 +1,8 @@
+streamlit>=1.56.0
+pandas>=3.0.0
+requests>=2.32.0
+plotly>=6.0.0
+python-dateutil>=2.9.0
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.25.0
+pyarrow>=23.0.0

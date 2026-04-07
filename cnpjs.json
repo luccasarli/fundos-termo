@@ -1,0 +1,98 @@
+{
+  "Mag Cash": {
+    "cnpj": "17.899.612/0001-60",
+    "nome_cvm": "MAG CASH FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+    "gestora": "Mongeral",
+    "confirmado": true
+  },
+  "Mag Cash 10": {
+    "cnpj": "47.046.855/0001-17",
+    "nome_cvm": "MAG CASH 10 FUNDO DE INVESTIMENTO RENDA FIXA",
+    "gestora": "Mongeral",
+    "confirmado": true
+  },
+  "Mag Prev Cash": {
+    "cnpj": "51.168.372/0001-62",
+    "nome_cvm": "ACS MAG PREV CASH FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+    "gestora": "Mongeral",
+    "confirmado": true
+  },
+  "V8 Cash": {
+    "cnpj": "30.509.221/0001-50",
+    "nome_cvm": "V8 CASH CLASSE DE INVESTIMENTO EM COTAS DE  CLASSE DE INVESTIMENTO RENDA FIXA - RESP LIMITADA",
+    "gestora": "V8 Capital",
+    "confirmado": true
+  },
+  "V8 Cash Platinum": {
+    "cnpj": "35.816.850/0001-47",
+    "nome_cvm": "V8 CASH PLATINUM 2 FIC DE FI FINANCEIRO RENDA FIXA CRÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â°DITO PRIVADO - RESPONSABILIDADE LIMITADA",
+    "gestora": "V8 Capital",
+    "confirmado": true
+  },
+  "V8 Vanquish": {
+    "cnpj": "36.017.289/0001-07",
+    "nome_cvm": "V8 VANQUISH TERMO CLASSE DE INVESTIMENTO  RENDA FIXA - RESP LIMITADA",
+    "gestora": "V8 Capital",
+    "confirmado": true
+  },
+  "V8 Vanquish Prev": {
+    "cnpj": "42.847.973/0001-00",
+    "nome_cvm": "V8 VANQUISH TERMO PREVIDÃŠNCIA CLASSE DE INVESTIMENTO RENDA FIXA CRÃ‰DITO PRIVADO",
+    "gestora": "V8 Capital",
+    "confirmado": true
+  },
+  "Az Quest Low Vol": {
+    "cnpj": "10.320.188/0001-09",
+    "nome_cvm": "AZ QUEST LOW VOL FUNDO DE INVESTIMENTO FINANCEIRO MULTIMERCADO RESPONSABILIDADE LIMITADA",
+    "gestora": "Az Quest",
+    "confirmado": true
+  },
+  "Az Quest Termo": {
+    "cnpj": "22.681.798/0001-17",
+    "nome_cvm": "AZ QUEST TERMO FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA LONGO PRAZO",
+    "gestora": "Az Quest",
+    "confirmado": true
+  },
+  "Giant Cash": {
+    "cnpj": "58.943.835/0001-65",
+    "nome_cvm": "GIANT CASH FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA",
+    "gestora": "Giant Steps",
+    "confirmado": true
+  },
+  "XP Termo": {
+    "cnpj": "41.888.464/0001-63",
+    "nome_cvm": "XP TERMO FUNDO DE INVESTIMENTO EM COTAS RENDA FIXA LONGO PRAZO RESPONSABILIDADE LIMITADA",
+    "gestora": "XP",
+    "confirmado": true
+  },
+  "Tropico Cash Plus": {
+    "cnpj": "47.409.927/0001-43",
+    "nome_cvm": "TROPICO CASH PLUS FUNDO DE INVESTIMENTO RENDA FIXA LONGO PRAZO",
+    "gestora": "Tropico",
+    "confirmado": true
+  },
+  "Springs Termo Previdencia": {
+    "cnpj": "61.251.736/0001-27",
+    "nome_cvm": "SPRINGS TERMO PREVIDÃŠNCIA FIFE FUNDO DE INVESTIMENTO FINANCEIRO MULTIMERCADO",
+    "gestora": "Springs",
+    "confirmado": true
+  },
+  "Ujay Cash": {
+    "cnpj": "47.032.680/0001-99",
+    "nome_cvm": "UJAY CASH FUNDO DE INVESTIMENTO MULTIMERCADO",
+    "gestora": "Ujay",
+    "confirmado": true
+  },
+  "Artesanal Prev FIM": {
+    "cnpj": "53.497.497/0001-61",
+    "nome_cvm": "ARTESANAL PREVIDÃƒÆ’Ã…Â NCIA FUNDO DE INVESTIMENTO MULTIMERCADO RESPONSABILIDADE LIMITADA",
+    "gestora": "Artesanal",
+    "confirmado": true
+  },
+  "XP Termo Prev": {
+    "cnpj": "48.927.913/0001-84",
+    "nome_cvm": "XP TERMO MASTER PREV FUNDO DE INVESTIMENTO RENDA FIXA CRÃƒâ€°DITO PRIVADO RESPONSABILIDADE LIMITADA",
+    "gestora": "XP",
+    "confirmado": true
+  }
+}

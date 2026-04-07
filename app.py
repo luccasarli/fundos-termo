@@ -6,11 +6,11 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from data.fundos import FUNDOS
-from services.bcb import cdi_resumo, load_cdi
-from services.cvm import calcular_rentabilidades, load_periodo
+from fundos import FUNDOS
+from bcb import cdi_resumo, load_cdi
+from cvm import calcular_rentabilidades, load_periodo
 
-CNPJS_PATH = os.path.join(os.path.dirname(__file__), "data", "cnpjs.json")
+CNPJS_PATH = os.path.join(os.path.dirname(__file__), "cnpjs.json")
 
 st.set_page_config(
     page_title="Fundos Termo",

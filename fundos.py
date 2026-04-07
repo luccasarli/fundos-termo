@@ -1,0 +1,18 @@
+FUNDOS = [
+    {"gestora": "Mongeral",     "nome": "Mag Cash"},
+    {"gestora": "Mongeral",     "nome": "Mag Cash 10"},
+    {"gestora": "Mongeral",     "nome": "Mag Prev Cash"},
+    {"gestora": "V8 Capital",   "nome": "V8 Cash"},
+    {"gestora": "V8 Capital",   "nome": "V8 Cash Platinum"},
+    {"gestora": "V8 Capital",   "nome": "V8 Vanquish"},
+    {"gestora": "V8 Capital",   "nome": "V8 Vanquish Prev"},
+    {"gestora": "Az Quest",     "nome": "Az Quest Low Vol"},
+    {"gestora": "Az Quest",     "nome": "Az Quest Termo"},
+    {"gestora": "Giant Steps",  "nome": "Giant Cash"},
+    {"gestora": "XP",           "nome": "XP Termo"},
+    {"gestora": "XP",           "nome": "XP Termo Prev"},
+    {"gestora": "Tropico",      "nome": "Tropico Cash Plus"},
+    {"gestora": "Springs",      "nome": "Springs Termo Previdencia"},
+    {"gestora": "Ujay",         "nome": "Ujay Cash"},
+    {"gestora": "Artesanal",    "nome": "Artesanal Prev FIM"},
+]

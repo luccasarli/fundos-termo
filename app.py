@@ -19,6 +19,28 @@ st.set_page_config(
 )
 
 # ---------------------------------------------------------------------------
+# Login
+# ---------------------------------------------------------------------------
+SENHA_CORRETA = "termo2026"
+
+if "autenticado" not in st.session_state:
+    st.session_state.autenticado = False
+
+if not st.session_state.autenticado:
+    st.title("📊 Fundos Termo")
+    st.markdown("###")
+    col1, col2, col3 = st.columns([2, 2, 2])
+    with col2:
+        senha = st.text_input("Senha de acesso", type="password", placeholder="Digite a senha...")
+        if st.button("Entrar", use_container_width=True):
+            if senha == SENHA_CORRETA:
+                st.session_state.autenticado = True
+                st.rerun()
+            else:
+                st.error("Senha incorreta.")
+    st.stop()
+
+# ---------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------
 
